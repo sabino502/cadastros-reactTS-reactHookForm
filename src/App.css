@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+body {
+  background-color: rgb(42, 42, 42);
+}
+
+form {
+  width: 320px;
+  margin: 20px auto;
+  border: 2px solid rgb(255, 255, 255);
+  padding: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+h1 {
+  text-align: center;
+  text-transform: uppercase;
+  background-color: rgb(0, 149, 255);
+  margin: -10px;
+  color: white;
+  margin-bottom: 15px;
+  padding: 8px 0 8px;
+  font-size: 25px;
+}
+
+.campo-form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+input {
+  padding: 12px;
+  border: 1.4px solid gray;
+  background-color: rgb(23, 23, 23);
+  border-radius: 4px;
+}
+
+.input-error {
+  border: 1px solid red;
+  box-shadow: 0 0 2px 2px rgba(255, 0, 0, 0.5);
+}
+
+p {
+  color: red;
+  font-size: 13px;
+}
+
+button {
+  width: 100%;
+  height: 45px;
+  border: none;
+  border-radius: 6px;
+  background-color: rgb(0, 149, 255);
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 100ms;
+}
+
+button:hover {
+  box-shadow: 0 0 10px 2px rgb(0, 149, 255);
+}
+
+.cadastros {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.cadastro {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  gap: 5px;
+  border: 1px solid white;
+}
+
+.cadastros p {
+  white-space: pre-wrap;
+  color: white;
+}
